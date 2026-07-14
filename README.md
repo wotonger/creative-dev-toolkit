@@ -1,4 +1,4 @@
-# Creative Dev Toolkit — 创意项目全流程工具包
+# Creative Dev Toolkit — 创意游戏项目skill
 
 > 从"我想做个游戏/应用"到"可运行的代码"的全流程工具包，整合 7 个实战验证过的核心工作流。
 
@@ -242,7 +242,7 @@ cmd = [
 
 ---
 
-## 作为 WorkBuddy Skill 使用
+## 作为  Skill 使用
 
 本工具包同时也是 [WorkBuddy](https://www.codebuddy.cn/) 的 Skill。将 `SKILL.md` 和 `scripts/` 目录放入 `~/.workbuddy/skills/creative-dev-toolkit/` 即可自动加载。
 
